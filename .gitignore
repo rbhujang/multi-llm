@@ -38,3 +38,5 @@ Thumbs.db
 *.temp
 
 main.go
+NOTES.md
+*TEST-PLAN.md
